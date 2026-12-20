@@ -1,0 +1,4 @@
+﻿model,source,actual,predicted,confidence,windows
+mean,SNARE/SNARE_29.webm,SNARE,KICK,0.6338361501693726,2
+geom,KICK/KICK_13.webm,KICK,CYMBAL,0.417094886302948,2
+mean,KICK/KICK_13.webm,KICK,CYMBAL,0.37478864192962646,2

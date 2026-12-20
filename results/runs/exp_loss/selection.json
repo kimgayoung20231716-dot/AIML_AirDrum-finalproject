@@ -1,0 +1,21 @@
+{
+  "model": "mlp",
+  "rule": "maximize val video accuracy, then val window accuracy, then minimize input width, then first in mlp/mean/geom",
+  "val_scores": {
+    "mlp": [
+      1.0,
+      0.9166666666666666,
+      -1890
+    ],
+    "mean": [
+      0.6666666666666666,
+      0.75,
+      -63
+    ],
+    "geom": [
+      0.8333333333333334,
+      0.9166666666666666,
+      -63
+    ]
+  }
+}

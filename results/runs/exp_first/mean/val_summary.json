@@ -1,0 +1,24 @@
+{
+  "model": "mean",
+  "run_id": "2026-12-20T11:03:27.544647+00:00",
+  "best_epoch": 26,
+  "best_val_window_accuracy": 0.75,
+  "train_windows": 48,
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "sequence_length": 30,
+  "features_per_frame": 63,
+  "input_features": 63,
+  "split": "val",
+  "video_correct": 4,
+  "videos": 6,
+  "video_accuracy": 0.6666666666666666,
+  "windows": 12,
+  "labels": {
+    "CYMBAL": 0,
+    "KICK": 1,
+    "SNARE": 2
+  }
+}
