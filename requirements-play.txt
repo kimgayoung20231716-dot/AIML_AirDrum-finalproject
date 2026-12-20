@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+jax==0.4.38
+jaxlib==0.4.38
+sounddevice==0.5.6
+Pillow==11.3.0
