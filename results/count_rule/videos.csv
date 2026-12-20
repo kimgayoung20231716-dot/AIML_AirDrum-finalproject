@@ -1,0 +1,40 @@
+﻿split,source,condition,actual,predicted,correct,frames,correct_frame_ratio,unclear_ratio,n_fist,n_1,n_2,n_3,n_open,n_unclear,n_missing
+trainval,CYMBAL_03.webm,정면,CYMBAL,CYMBAL,1,52,1.0,0.0,0,0,0,52,0,0,0
+trainval,CYMBAL_06.webm,멀리,CYMBAL,CYMBAL,1,52,1.0,0.0,0,0,0,52,0,0,0
+trainval,CYMBAL_09.webm,가까이,CYMBAL,CYMBAL,1,53,1.0,0.0,0,0,0,53,0,0,0
+trainval,CYMBAL_12.webm,옆으로 회전,CYMBAL,CYMBAL,1,52,0.11538461538461539,0.8846153846153846,0,0,0,6,0,46,0
+trainval,CYMBAL_15.webm,앞으로 기울임,CYMBAL,CYMBAL,1,53,1.0,0.0,0,0,0,53,0,0,0
+trainval,CYMBAL_18.webm,정면,CYMBAL,CYMBAL,1,52,1.0,0.0,0,0,0,52,0,0,0
+trainval,CYMBAL_21.webm,멀리,CYMBAL,CYMBAL,1,52,0.8653846153846154,0.0,0,0,7,45,0,0,0
+trainval,CYMBAL_24.webm,가까이,CYMBAL,CYMBAL,1,53,1.0,0.0,0,0,0,53,0,0,0
+trainval,CYMBAL_27.webm,옆으로 회전,CYMBAL,CYMBAL,1,52,1.0,0.0,0,0,0,52,0,0,0
+trainval,CYMBAL_30.webm,앞으로 기울임,CYMBAL,CYMBAL,1,53,1.0,0.0,0,0,0,53,0,0,0
+trainval,KICK_01.webm,정면,KICK,KICK,1,52,1.0,0.0,0,52,0,0,0,0,0
+trainval,KICK_04.webm,멀리,KICK,KICK,1,53,0.660377358490566,0.0,0,35,0,18,0,0,0
+trainval,KICK_07.webm,가까이,KICK,KICK,1,53,1.0,0.0,0,53,0,0,0,0,0
+trainval,KICK_10.webm,옆으로 회전,KICK,KICK,1,53,1.0,0.0,0,53,0,0,0,0,0
+trainval,KICK_13.webm,앞으로 기울임,KICK,KICK,1,53,0.49056603773584906,0.03773584905660377,0,26,0,25,0,2,0
+trainval,KICK_16.webm,정면,KICK,KICK,1,53,1.0,0.0,0,53,0,0,0,0,0
+trainval,KICK_19.webm,멀리,KICK,KICK,1,53,1.0,0.0,0,53,0,0,0,0,0
+trainval,KICK_22.webm,가까이,KICK,KICK,1,52,1.0,0.0,0,52,0,0,0,0,0
+trainval,KICK_25.webm,옆으로 회전,KICK,KICK,1,53,1.0,0.0,0,53,0,0,0,0,0
+trainval,KICK_28.webm,앞으로 기울임,KICK,KICK,1,52,1.0,0.0,0,52,0,0,0,0,0
+trainval,SNARE_02.webm,정면,SNARE,SNARE,1,53,0.9056603773584906,0.0,0,5,48,0,0,0,0
+trainval,SNARE_05.webm,멀리,SNARE,SNARE,1,52,1.0,0.0,0,0,52,0,0,0,0
+trainval,SNARE_08.webm,가까이,SNARE,SNARE,1,53,1.0,0.0,0,0,53,0,0,0,0
+trainval,SNARE_11.webm,옆으로 회전,SNARE,SNARE,1,52,1.0,0.0,0,0,52,0,0,0,0
+trainval,SNARE_14.webm,앞으로 기울임,SNARE,SNARE,1,53,0.6037735849056604,0.018867924528301886,0,20,32,0,0,1,0
+trainval,SNARE_17.webm,정면,SNARE,SNARE,1,52,1.0,0.0,0,0,52,0,0,0,0
+trainval,SNARE_20.webm,멀리,SNARE,SNARE,1,52,0.75,0.0,0,13,39,0,0,0,0
+trainval,SNARE_23.webm,가까이,SNARE,SNARE,1,52,1.0,0.0,0,0,52,0,0,0,0
+trainval,SNARE_26.webm,옆으로 회전,SNARE,SNARE,1,53,1.0,0.0,0,0,53,0,0,0,0
+trainval,SNARE_29.webm,앞으로 기울임,SNARE,SNARE,1,52,1.0,0.0,0,0,52,0,0,0,0
+test,CYMBAL_33.webm,테스트 정면,CYMBAL,CYMBAL,1,120,1.0,0.0,0,0,0,120,0,0,0
+test,CYMBAL_36.webm,테스트 기울임,CYMBAL,CYMBAL,1,120,1.0,0.0,0,0,0,120,0,0,0
+test,CYMBAL_39.webm,테스트 비스듬,CYMBAL,CYMBAL,1,120,0.9833333333333333,0.016666666666666666,0,0,0,118,0,2,0
+test,KICK_31.webm,테스트 정면,KICK,KICK,1,120,1.0,0.0,0,120,0,0,0,0,0
+test,KICK_34.webm,테스트 기울임,KICK,KICK,1,120,1.0,0.0,0,120,0,0,0,0,0
+test,KICK_37.webm,테스트 비스듬,KICK,KICK,1,120,1.0,0.0,0,120,0,0,0,0,0
+test,SNARE_32.webm,테스트 정면,SNARE,SNARE,1,120,1.0,0.0,0,0,120,0,0,0,0
+test,SNARE_35.webm,테스트 기울임,SNARE,SNARE,1,119,1.0,0.0,0,0,119,0,0,0,0
+test,SNARE_38.webm,테스트 비스듬,SNARE,SNARE,1,120,1.0,0.0,0,0,120,0,0,0,0

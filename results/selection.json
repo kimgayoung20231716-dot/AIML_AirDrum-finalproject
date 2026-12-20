@@ -1,0 +1,25 @@
+{
+  "model": "geom",
+  "criterion": "cv",
+  "rule": "leave-one-pose-out CV accuracy, then val video accuracy, then val window accuracy, then minimize input width, then first in mlp/mean/geom",
+  "val_scores": {
+    "mlp": [
+      0.7666666666666667,
+      1.0,
+      0.9166666666666666,
+      -1890
+    ],
+    "mean": [
+      0.7666666666666667,
+      0.6666666666666666,
+      0.75,
+      -63
+    ],
+    "geom": [
+      0.9333333333333333,
+      0.8333333333333334,
+      0.9166666666666666,
+      -63
+    ]
+  }
+}

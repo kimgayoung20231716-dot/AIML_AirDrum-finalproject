@@ -1,0 +1,4 @@
+﻿model,seed,epochs,batch_size,learning_rate,correct,videos,accuracy
+mlp,42,30,16,0.001,23,30,0.7666666666666667
+mean,42,30,16,0.001,23,30,0.7666666666666667
+geom,42,30,16,0.001,28,30,0.9333333333333333
