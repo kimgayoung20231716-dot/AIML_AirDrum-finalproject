@@ -1,0 +1,40 @@
+﻿file,hand,instruction,seconds,count,label,split,frame
+data/raw_videos/KICK/KICK_01.webm,오른손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,1,KICK,train_val,report_frames/KICK_01.jpg
+data/raw_videos/SNARE/SNARE_02.webm,오른손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,2,SNARE,train_val,report_frames/SNARE_02.jpg
+data/raw_videos/CYMBAL/CYMBAL_03.webm,오른손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_03.jpg
+data/raw_videos/KICK/KICK_04.webm,오른손,손을 조금 멀리 두세요.,3.5,1,KICK,train_val,report_frames/KICK_04.jpg
+data/raw_videos/SNARE/SNARE_05.webm,오른손,손을 조금 멀리 두세요.,3.5,2,SNARE,train_val,report_frames/SNARE_05.jpg
+data/raw_videos/CYMBAL/CYMBAL_06.webm,오른손,손을 조금 멀리 두세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_06.jpg
+data/raw_videos/KICK/KICK_07.webm,오른손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,1,KICK,train_val,report_frames/KICK_07.jpg
+data/raw_videos/SNARE/SNARE_08.webm,오른손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,2,SNARE,train_val,report_frames/SNARE_08.jpg
+data/raw_videos/CYMBAL/CYMBAL_09.webm,오른손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_09.jpg
+data/raw_videos/KICK/KICK_10.webm,오른손,손을 옆으로 조금만 돌리세요.,3.5,1,KICK,train_val,report_frames/KICK_10.jpg
+data/raw_videos/SNARE/SNARE_11.webm,오른손,손을 옆으로 조금만 돌리세요.,3.5,2,SNARE,train_val,report_frames/SNARE_11.jpg
+data/raw_videos/CYMBAL/CYMBAL_12.webm,오른손,손을 옆으로 조금만 돌리세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_12.jpg
+data/raw_videos/KICK/KICK_13.webm,오른손,손목을 앞으로 살짝 기울이세요.,3.5,1,KICK,train_val,report_frames/KICK_13.jpg
+data/raw_videos/SNARE/SNARE_14.webm,오른손,손목을 앞으로 살짝 기울이세요.,3.5,2,SNARE,train_val,report_frames/SNARE_14.jpg
+data/raw_videos/CYMBAL/CYMBAL_15.webm,오른손,손목을 앞으로 살짝 기울이세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_15.jpg
+data/raw_videos/KICK/KICK_16.webm,왼손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,1,KICK,train_val,report_frames/KICK_16.jpg
+data/raw_videos/SNARE/SNARE_17.webm,왼손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,2,SNARE,train_val,report_frames/SNARE_17.jpg
+data/raw_videos/CYMBAL/CYMBAL_18.webm,왼손,손바닥이 카메라를 향하도록 손목을 세워요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_18.jpg
+data/raw_videos/KICK/KICK_19.webm,왼손,손을 조금 멀리 두세요.,3.5,1,KICK,train_val,report_frames/KICK_19.jpg
+data/raw_videos/SNARE/SNARE_20.webm,왼손,손을 조금 멀리 두세요.,3.5,2,SNARE,train_val,report_frames/SNARE_20.jpg
+data/raw_videos/CYMBAL/CYMBAL_21.webm,왼손,손을 조금 멀리 두세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_21.jpg
+data/raw_videos/KICK/KICK_22.webm,왼손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,1,KICK,train_val,report_frames/KICK_22.jpg
+data/raw_videos/SNARE/SNARE_23.webm,왼손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,2,SNARE,train_val,report_frames/SNARE_23.jpg
+data/raw_videos/CYMBAL/CYMBAL_24.webm,왼손,손을 조금 가까이 두세요. 손끝은 화면 안에 두세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_24.jpg
+data/raw_videos/KICK/KICK_25.webm,왼손,손을 옆으로 조금만 돌리세요.,3.5,1,KICK,train_val,report_frames/KICK_25.jpg
+data/raw_videos/SNARE/SNARE_26.webm,왼손,손을 옆으로 조금만 돌리세요.,3.5,2,SNARE,train_val,report_frames/SNARE_26.jpg
+data/raw_videos/CYMBAL/CYMBAL_27.webm,왼손,손을 옆으로 조금만 돌리세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_27.jpg
+data/raw_videos/KICK/KICK_28.webm,왼손,손목을 앞으로 살짝 기울이세요.,3.5,1,KICK,train_val,report_frames/KICK_28.jpg
+data/raw_videos/SNARE/SNARE_29.webm,왼손,손목을 앞으로 살짝 기울이세요.,3.5,2,SNARE,train_val,report_frames/SNARE_29.jpg
+data/raw_videos/CYMBAL/CYMBAL_30.webm,왼손,손목을 앞으로 살짝 기울이세요.,3.5,3,CYMBAL,train_val,report_frames/CYMBAL_30.jpg
+data/test_videos/KICK/KICK_31.webm,오른손,바꾼 자리에서 정면을 향하세요.,8,1,KICK,test,report_frames/KICK_31.jpg
+data/test_videos/SNARE/SNARE_32.webm,오른손,바꾼 자리에서 정면을 향하세요.,8,2,SNARE,test,report_frames/SNARE_32.jpg
+data/test_videos/CYMBAL/CYMBAL_33.webm,오른손,바꾼 자리에서 정면을 향하세요.,8,3,CYMBAL,test,report_frames/CYMBAL_33.jpg
+data/test_videos/KICK/KICK_34.webm,왼손,손목을 약간 기울인 채 유지하세요.,8,1,KICK,test,report_frames/KICK_34.jpg
+data/test_videos/SNARE/SNARE_35.webm,왼손,손목을 약간 기울인 채 유지하세요.,8,2,SNARE,test,report_frames/SNARE_35.jpg
+data/test_videos/CYMBAL/CYMBAL_36.webm,왼손,손목을 약간 기울인 채 유지하세요.,8,3,CYMBAL,test,report_frames/CYMBAL_36.jpg
+data/test_videos/KICK/KICK_37.webm,오른손,약간 비스듬한 각도로 손을 보여 주세요.,8,1,KICK,test,report_frames/KICK_37.jpg
+data/test_videos/SNARE/SNARE_38.webm,오른손,약간 비스듬한 각도로 손을 보여 주세요.,8,2,SNARE,test,report_frames/SNARE_38.jpg
+data/test_videos/CYMBAL/CYMBAL_39.webm,오른손,약간 비스듬한 각도로 손을 보여 주세요.,8,3,CYMBAL,test,report_frames/CYMBAL_39.jpg
